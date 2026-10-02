@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+*.env
+
+# ML model cache
+.cache/
+~/.cache/huggingface/
+
+# Output / processed files
+output/
+storage/
+backend/output/
+backend/storage/
+
+# ChromaDB data
+chroma_data/
+
+# Frontend build
+frontend/dist/
+frontend/node_modules/
+frontend/src/assets/hero.png
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+/tmp/
